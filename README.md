@@ -39,7 +39,7 @@ Readwise Books ──► match each book on Hardcover ──► loved = finished
 
 - `src/readwise.mjs` and `src/audible.mjs` load the library. `src/match.mjs` finds each book on Hardcover (most of my Goodreads imports have no ISBN, so this matters most).
 - `src/recommend.mjs` picks and filters. `src/model.mjs` sorts by a cautious estimate of my 5★ rate per series or author; a small model trained on my ratings breaks ties and hides the weakest. Neither uses Hardcover's community rating, which didn't predict mine.
-- `src/render.mjs` writes one static page. No dependencies, Node 26 (`nvm use`).
+- `src/render.mjs` writes one static page. No dependencies, Node 26, pinned in `mise.toml` ([mise](https://mise.jdx.dev) switches to it in this folder).
 
 ## Run it
 
